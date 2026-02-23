@@ -1,0 +1,240 @@
+body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    /* Card */
+    .forgot-wrapper {
+      background: #fff;
+      padding: 40px 35px;
+      border-radius: 16px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+      animation: fadeIn 0.8s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .forgot-wrapper::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: linear-gradient(60deg, rgba(102,126,234,0.2), rgba(118,75,162,0.2));
+      transform: rotate(25deg);
+      animation: moveBg 6s linear infinite;
+    }
+
+    @keyframes moveBg {
+      0% { transform: rotate(25deg) translate(0,0); }
+      50% { transform: rotate(25deg) translate(20px,20px); }
+      100% { transform: rotate(25deg) translate(0,0); }
+    }
+
+    .forgot-wrapper h2 {
+      margin-bottom: 20px;
+      color: #333;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    /* Form */
+    .forgot-wrapper form {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .forgot-wrapper label {
+      text-align: left;
+      font-size: 14px;
+      color: #555;
+      font-weight: 500;
+    }
+
+    .forgot-wrapper input[type="email"] {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .forgot-wrapper input[type="email"]:focus {
+      border-color: #667eea;
+      box-shadow: 0 0 6px rgba(102,126,234,0.5);
+    }
+
+    .forgot-wrapper button {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: #fff;
+      border: none;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+      letter-spacing: 0.5px;
+    }
+
+    .forgot-wrapper button:hover {
+      background: linear-gradient(135deg, #5a6de0, #6b3e91);
+      transform: scale(1.05);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+    }
+
+    .forgot-wrapper p {
+      margin-top: 20px;
+      font-size: 14px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .forgot-wrapper a {
+      color: #667eea;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .forgot-wrapper a:hover {
+      color: #764ba2;
+    }
+
+    /* Messages */
+    .message {
+      margin-bottom: 20px;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 14px;
+      animation: fadeIn 0.6s ease;
+      position: relative;
+      z-index: 2;
+    }
+
+    .message.success {
+      background: #e6ffed;
+      color: #256029;
+      border: 1px solid #a6d9a6;
+    }
+
+    .message.error {
+      background: #ffe6e6;
+      color: #842029;
+      border: 1px solid #e6aaaa;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-15px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+
+/* ====== RESET WRAPPER ====== */
+.reset-wrapper {
+  max-width: 420px;
+  width: 90%;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+  text-align: center;
+  animation: fadeInUp 0.8s ease;
+}
+
+.reset-wrapper h2 {
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* ====== MESSAGE ====== */
+.message {
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  font-size: 0.95rem;
+}
+.message.success {
+  background: #e6ffed;
+  color: #2e7d32;
+  border: 1px solid #a6d9a6;
+}
+.message.error {
+  background: #ffe6e6;
+  color: #842029;
+  border: 1px solid #e6aaaa;
+}
+
+/* ====== FORM ELEMENTS ====== */
+label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #444;
+  text-align: left;
+}
+
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s;
+  font-size: 15px;
+  background: #f9f9f9;
+}
+input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 8px rgba(102,126,234,0.4);
+  background: #fff;
+  transform: translateY(-2px);
+}
+
+/* ====== BUTTON ====== */
+button {
+  display: inline-block;
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+  box-shadow: 0 6px 16px rgba(118,75,162,0.3);
+}
+button:hover {
+  background: linear-gradient(135deg, #5a6de0, #6b3e91);
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* ====== ANIMATIONS ====== */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,656 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* Updated: Clean, flat background with gradient animation */
+body {
+    background: linear-gradient(270deg, #a8c0ff, #3f2b96, #00c6ff, #5433ff);
+    background-size: 400% 400%; /* Make the background larger than the viewport */
+    color: #333;
+    min-height: 100vh;
+    animation: backgroundShift 15s ease infinite; /* Smoothly shift the background */
+    background-size:  12000px; /* One image is its natural size, the other is 100px */
+}
+
+
+
+/* Updated: Login and Register page specific styles */
+.login-page, .register-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(45deg, #ffc700, #ff4c4c, #ff9f00, #d400ff);
+    background-size: 400% 400%;
+    animation: backgroundShift 20s ease infinite; /* New animation for login/register */
+
+}
+
+/* --- */
+
+/* New: Simple header with shadow  top color */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #f5f4f7;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    animation: fadeInDown 0.6s ease forwards;
+}
+/* color cart change */
+.logo {
+    color: #0056b3;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+/* New: Horizontal navigation */
+.top-nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.top-nav a {
+    color: #6a6a6a;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.top-nav a:hover {
+    color: #007bff;
+}
+
+.search-form {
+    position: relative;
+}
+
+.search-form input {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    outline: none;
+    transition: all 0.3s ease;
+}
+.search-form input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+}
+.search-form button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.user-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}   
+
+.welcome {
+    color: #555;
+    font-weight: 500;
+}
+
+/* Buttons with modern, animated look add cart and logout buttons */
+.btn {
+    display: inline-block;
+    color: #0056b3;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+    cursor: pointer;
+    animation: popIn 0.5s ease-out forwards;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+    animation: pulse 1s infinite;
+}
+
+/* Specific button colors */
+.btn-login {
+    background-color: #007bff;
+}
+.btn-login:hover {
+    background-color: #007bff;
+}
+.btn-register {
+    background-color: #007bff;
+}
+.btn-register:hover {
+    background-color: #0056b3;
+}
+
+/* --- */
+
+/* Hero section with a clean look */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #e9ecef;
+    margin-bottom: 20px;
+    animation: fadeIn 1s ease forwards;
+}
+.hero h1 {
+    font-size: 48px;
+    color: #333;
+    margin-bottom: 10px;
+}
+.hero-sub {
+    font-size: 18px;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* --- */
+
+/* Product grid */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 20px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* New: Modern product card with softer shadows */
+.product-card {
+    background: #dbd9d9;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    overflow: hidden;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-card a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.product-card .thumb {
+    width: 100%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.price {
+    font-weight: 600;
+    color: #0056b3;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+/* --- */
+
+/* Info sections */
+.info-section {
+    text-align: center;
+    padding: 50px 20px;
+    max-width: 800px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.info-section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #4a4a4a;
+}
+.info-section p {
+    line-height: 1.6;
+    color: #666;
+}
+
+/* ---1 */
+
+
+  /* Background Overlay */
+
+  /* Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes slideUp {
+    from { transform: translateY(60px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes popIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* New: Background animation keyframes */
+@keyframes backgroundShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* --- */
+
+/* New: Product actions */
+.card-actions {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.card-actions button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.card-actions .add-to-cart {
+    background-color: #007bff;
+    color: #fff;
+}
+.card-actions .add-to-cart:hover {
+    background-color: #0056b3;
+}
+.card-actions .view-more {
+    background-color: #f0f2f5;
+    color: #333;
+    border: 1px solid #ddd;
+}
+.card-actions .view-more:hover {
+    background-color: #e2e6ea;
+}
+
+/* New: Styles for the shopping cart icon and count */
+.icons {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cart-count {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: #dc3545; /* cart color Red for attention */
+    color: #fff; /* White text */
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1;
+    min-width: 20px;
+    text-align: center;
+}
+
+.welcome {
+    color: #555;
+    font-weight: 500;
+    margin-right: 15px; /* Add some spacing */
+    
+}
+
+/* New: Styles for the product action buttons */
+.product-card .actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* Base style for both buttons */
+.product-card .actions button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px; /* Softer, pill-shaped buttons */
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+/* Hover and active effects for both buttons */
+.product-card .actions button:hover {
+    transform: translateY(-2px); /* Lift button on hover */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Enhance shadow on hover */
+}
+
+.product-card .actions button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Specific styling for the 'Add to cart' button */
+.product-card .actions .add-to-cart {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.product-card .actions .add-to-cart:hover {
+    background-color: #0056b3;
+}
+
+/* Specific styling for the 'Details' button */
+.product-card .actions .view-details {
+    background-color: #e9ecef;
+    color: #333;
+    border: 1px solid #ced4da;
+}
+
+.product-card .actions .view-details:hover {
+    background-color: #d1d6db;
+    color: #000;
+}
+
+
+
+
+    /* Background Overlay */
+  .modal {
+    display: none; /* hidden by default */
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.4s ease forwards;
+  }
+
+  /* Modal Content Box */
+  .modal-content {
+    background: #fff;
+    border-radius: 18px;
+    padding: 25px 30px;
+    width: 350px;
+    max-width: 90%;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: slideUp 0.5s ease forwards;
+    background-image: url('https://www.bing.com/images/search?view=detailV2&ccid=gfwRnYyc&id=3E7704A3C41C7C6059124171905608E43F016707&thid=OIP.gfwRnYycPq_c0FRH0-10XAHaEK&mediaurl=https%3a%2f%2fimg.freepik.com%2fpremium-vector%2fonline-shopping-digital-technology-with-icon-blue-background-ecommerce-online-store-marketing_252172-219.jpg&exph=352&expw=626&q=ecommerce+background+images&FORM=IRPRST&ck=21E8359D7B27959FC02B4EAD70D6C46C&selectedIndex=0&itb=0');
+
+  }
+
+  /* Close Button */
+  .modal-content .close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .modal-content .close:hover {
+    transform: rotate(90deg);
+    color: #ff4b5c;
+  }
+
+  /* Title */
+  .modal-content h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    text-align: center;
+    color: #333;
+  }
+
+  /* Form Styles */
+  .modal-content form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .modal-content label {
+    font-size: 1z4px;
+    font-weight: 500;
+    color: #444;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .modal-content input {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    outline: none;
+    transition: 0.3s;
+  }
+
+  .modal-content input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.5);
+    transform: scale(1.02);
+  }
+
+  /* Button */
+  .modal-content button {
+    padding: 12px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .modal-content button:hover {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  }
+
+  /* Switch Link */
+  .modal-switch {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555;
+  }
+
+  .modal-switch a {
+    color: #667eea;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  .modal-switch a:hover {
+    color: #764ba2;
+  }
+   .modal-content {
+  margin-left: 600px;
+  margin-top: 170px;
+  background-size: cover;
+  
+}
+
+
+  /* Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes slideUp {
+    from { transform: translateY(60px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  .hero {
+    padding: 4rem 2rem;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.8), rgba(118, 75, 162, 0.8)), url('https://placehold.co/1200x400/764ba2/white?text=Welcome!') no-repeat center center/cover;
+    border-radius: 100px;
+    margin-bottom: 1rem;
+    animation: fadeIn 1.5s;
+}
+
+/* Top ecommerce/media icons */
+    .media-icons-top {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      align-items: center;
+      padding: 10px;
+      background: #f8f8f8;
+    }
+    .media-icons-top a {
+      font-size: 28px;
+      color: #333;
+      transition: transform 0.3s ease, color 0.3s ease;
+    }
+    .media-icons-top a:hover {
+      transform: scale(1.2);
+      color: #e67e22;
+    }
+
+
+    /* Social icons in About */
+    .social-icons {
+      margin-top: 15px;
+      display: flex;
+      gap: 30px;
+      margin: 50;
+    }
+    .social-icons a {
+      font-size: 28px;
+      color: #444;
+      transition: transform 0.3s ease, color 0.3s ease;
+    }
+    .social-icons a:hover {
+      transform: scale(1.2);
+      color: #0077ff;
+    }
+
+    /* Social icons in About */
+    .social-icons {
+     margin-top: 15px;
+     display: flex;
+     justify-content: center;   /* Center horizontally */
+     gap: 20px;
+   }
+
+
+   /* ====== AUTH LINKS (Forgot + Switch) ====== */
+.forgot-password,
+.modal-switch {
+  text-align: center;
+  margin-top: 14px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.forgot-password a,
+.modal-switch a {
+  color: #667eea;
+  font-weight: 600;
+  position: relative;
+  transition: 0.3s;
+  padding-bottom: 2px;
+}
+
+/* Underline animation */
+.forgot-password a::after,
+.modal-switch a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  transition: width 0.3s ease;
+}
+
+.forgot-password a:hover::after,
+.modal-switch a:hover::after {
+  width: 100%;
+}
+
+.forgot-password a:hover,
+.modal-switch a:hover {
+  color: #764ba2;
+}
+
+
+     
+
